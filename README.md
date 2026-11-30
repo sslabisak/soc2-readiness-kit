@@ -4,6 +4,8 @@ How I would get an AI software company ready for its SOC 2 audit, shown on one f
 
 The company, Sedgewren, is invented. So are its people and its data.
 
+The same material is easier to read on the site: [soc2-readiness-kit.pplx.app](https://soc2-readiness-kit.pplx.app)
+
 ## Run it
 
 You need Python 3.9 or later. There is nothing to install.
