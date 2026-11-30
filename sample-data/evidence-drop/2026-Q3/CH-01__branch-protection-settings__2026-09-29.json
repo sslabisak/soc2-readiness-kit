@@ -1,0 +1,8 @@
+{
+  "sample_placeholder": true,
+  "note": "Sample placeholder. Sedgewren is a fictional company and this file holds no real data.",
+  "control_id": "CH-01",
+  "control": "Every production change is a pull request approved by a second engineer with passing tests, and the main branch is protected.",
+  "a_real_file_would_be": "branch protection settings, dated 2026-09-29",
+  "evidence_expected": "Branch protection settings; sample of merged pull requests"
+}

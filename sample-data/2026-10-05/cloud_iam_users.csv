@@ -1,0 +1,15 @@
+user_name,email,account_type,policy,mfa,last_activity,owner_email
+daniel.reyes,daniel.reyes@sedgewren.example,human,Admin,false,2026-09-28,
+ben.whitlock,ben.whitlock@sedgewren.example,human,Admin,true,2026-10-05,
+priya.natarajan,priya.natarajan@sedgewren.example,human,Admin,true,2026-10-01,
+tomasz.wieczorek,tomasz.wieczorek@sedgewren.example,human,PowerUser,true,2026-10-05,
+hannah.lindqvist,hannah.lindqvist@sedgewren.example,human,PowerUser,true,2026-10-02,
+arjun.bhatt,arjun.bhatt@sedgewren.example,human,PowerUser,true,2026-10-05,
+naomi.feldman,naomi.feldman@sedgewren.example,human,PowerUser,true,2026-10-05,
+sofia.castellanos,sofia.castellanos@sedgewren.example,human,ReadOnly,true,2026-09-30,
+yuki.tanabe,yuki.tanabe@sedgewren.example,human,ReadOnly,true,2026-04-18,
+jonas.keller,jonas.keller@sedgewren.example,human,PowerUser,true,2026-08-12,
+svc-deploy,svc-deploy@sedgewren.example,service,Admin,,2026-10-05,ben.whitlock@sedgewren.example
+svc-model-gateway,svc-model-gateway@sedgewren.example,service,PowerUser,,2026-10-05,arjun.bhatt@sedgewren.example
+svc-export-legacy,svc-export-legacy@sedgewren.example,service,PowerUser,,2026-09-30,jonas.keller@sedgewren.example
+svc-metrics,svc-metrics@sedgewren.example,service,ReadOnly,,2026-10-05,

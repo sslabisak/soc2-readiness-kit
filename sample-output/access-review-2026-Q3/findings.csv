@@ -1,0 +1,13 @@
+finding_id,severity,rule,system,account,person,detail,control,recommended_action
+AR-2026Q3-001,High,ADMIN_NO_MFA,Cloud platform,daniel.reyes,Daniel Reyes,Role: Admin.,AC-01,Enroll in multi-factor authentication or remove the privilege.
+AR-2026Q3-002,High,TERMINATED_ACTIVE,Cloud platform,jonas.keller,Jonas Keller,Employee ended 2026-08-14; account still active 52 days later. Role: PowerUser.,HR-03,Remove the account and review its activity since the end date.
+AR-2026Q3-003,High,TERMINATED_ACTIVE,Source control,jkeller,Jonas Keller,Employee ended 2026-08-14; account still active 52 days later. Role: member.,HR-03,Remove the account and review its activity since the end date.
+AR-2026Q3-004,High,NO_ROSTER_MATCH,Source control,twieczorek-dev,,tomasz.w.dev@mailbox.example is not on the roster.,AC-02,Identify the owner or remove the account.
+AR-2026Q3-005,High,TERMINATED_ACTIVE,Support console,nikhil.varma@sedgewren.example,Nikhil Varma,Contractor ended 2026-07-31; account still active 66 days later. Role: agent.,HR-03,Remove the account and review its activity since the end date.
+AR-2026Q3-006,Medium,SERVICE_ACCOUNT_OWNER,Cloud platform,svc-export-legacy,Jonas Keller,Owner left on 2026-08-14.,AC-06,Assign a current owner and rotate the credential.
+AR-2026Q3-007,Medium,SERVICE_ACCOUNT_OWNER,Cloud platform,svc-metrics,,No owner is recorded.,AC-06,Assign a current owner and rotate the credential.
+AR-2026Q3-008,Medium,NO_MFA,Identity provider,chloe.marchetti,Chloe Marchetti,Role: user.,AC-01,Enroll in multi-factor authentication.
+AR-2026Q3-009,Medium,PRIVILEGE_OUTSIDE_ROLE,Identity provider,peter.okonkwo,Peter Okonkwo,"People holds admin; approved: Engineering, Security.",AC-04,"Remove the privilege, or approve it and update the role matrix."
+AR-2026Q3-010,Medium,PRIVILEGE_OUTSIDE_ROLE,Support console,samir.qureshi@sedgewren.example,Samir Qureshi,"Sales holds admin; approved: Security, Support.",AC-04,"Remove the privilege, or approve it and update the role matrix."
+AR-2026Q3-011,Low,DORMANT,Cloud platform,yuki.tanabe,Yuki Tanabe,"Last activity 2026-04-18, more than 90 days ago.",AC-03,Confirm the need with the manager or remove the account.
+AR-2026Q3-012,Low,DORMANT,Source control,obrandt,Olivia Brandt,"Last activity 2026-05-02, more than 90 days ago.",AC-03,Confirm the need with the manager or remove the account.

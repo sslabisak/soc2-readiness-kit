@@ -1,0 +1,13 @@
+finding_id,decision,reason,ticket,due_date,reviewer,decided_on
+AR-2026Q3-001,Change,Enroll the account in multi-factor authentication.,SEC-401,2026-10-08,Priya Natarajan,2026-10-06
+AR-2026Q3-002,Remove,Employee left on August 14. Review activity since that date.,SEC-402,2026-10-08,Priya Natarajan,2026-10-06
+AR-2026Q3-003,Remove,Employee left on August 14. Review activity since that date.,SEC-403,2026-10-08,Priya Natarajan,2026-10-06
+AR-2026Q3-004,Remove,Personal account. Work happens on the company account only.,SEC-404,2026-10-08,Priya Natarajan,2026-10-06
+AR-2026Q3-005,Remove,Contract ended on July 31. Review conversations viewed since that date.,SEC-405,2026-10-08,Priya Natarajan,2026-10-06
+AR-2026Q3-006,Change,Reassign to the Site Reliability Engineer and rotate the key.,SEC-406,2026-10-16,Priya Natarajan,2026-10-06
+AR-2026Q3-007,Change,Assign an owner and rotate the key.,SEC-407,2026-10-16,Priya Natarajan,2026-10-06
+AR-2026Q3-008,Change,Enroll the account in multi-factor authentication.,SEC-408,2026-10-16,Priya Natarajan,2026-10-06
+AR-2026Q3-009,Keep,People Operations creates and disables accounts at hire and exit. Approved by the Head of Security; role matrix updated.,SEC-409,,Priya Natarajan,2026-10-06
+AR-2026Q3-010,Remove,Sales does not need the administrator role.,SEC-410,2026-10-16,Priya Natarajan,2026-10-06
+AR-2026Q3-011,Remove,No activity since April. The manager confirmed the access is not needed.,SEC-411,2026-10-30,Priya Natarajan,2026-10-06
+AR-2026Q3-012,Remove,No activity since May. The manager confirmed the access is not needed.,SEC-412,2026-10-30,Priya Natarajan,2026-10-06

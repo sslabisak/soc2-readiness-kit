@@ -1,0 +1,8 @@
+{
+  "sample_placeholder": true,
+  "note": "Sample placeholder. Sedgewren is a fictional company and this file holds no real data.",
+  "control_id": "DT-03",
+  "control": "Customer isolation is tested on every release: one customer's data cannot be retrieved in another customer's session.",
+  "a_real_file_would_be": "isolation test results, dated 2026-09-30",
+  "evidence_expected": "Isolation test results"
+}

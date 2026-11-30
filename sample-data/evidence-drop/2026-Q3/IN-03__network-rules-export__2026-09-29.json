@@ -1,0 +1,8 @@
+{
+  "sample_placeholder": true,
+  "note": "Sample placeholder. Sedgewren is a fictional company and this file holds no real data.",
+  "control_id": "IN-03",
+  "control": "Production has no publicly reachable administrative ports, and network rules change only by reviewed pull request.",
+  "a_real_file_would_be": "network rules export, dated 2026-09-29",
+  "evidence_expected": "Network rule export; change history"
+}

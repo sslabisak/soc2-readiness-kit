@@ -1,0 +1,8 @@
+{
+  "sample_placeholder": true,
+  "note": "Sample placeholder. Sedgewren is a fictional company and this file holds no real data.",
+  "control_id": "AI-01",
+  "control": "Model providers are reviewed as subprocessors, their agreements bar training on customer data, and their retention settings are evidenced.",
+  "a_real_file_would_be": "model provider retention settings, dated 2026-09-22",
+  "evidence_expected": "Provider agreements; retention configuration export"
+}

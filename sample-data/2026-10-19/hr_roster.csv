@@ -1,0 +1,29 @@
+employee_id,name,email,department,title,employment_type,start_date,end_date
+E001,Maya Okafor,maya.okafor@sedgewren.example,Executive,Chief Executive Officer,employee,2022-03-01,
+E002,Daniel Reyes,daniel.reyes@sedgewren.example,Engineering,Chief Technology Officer,employee,2022-03-01,
+E003,Priya Natarajan,priya.natarajan@sedgewren.example,Security,Head of Security,employee,2024-01-15,
+E004,Tomasz Wieczorek,tomasz.wieczorek@sedgewren.example,Engineering,Staff Engineer,employee,2022-06-13,
+E005,Hannah Lindqvist,hannah.lindqvist@sedgewren.example,Engineering,Senior Engineer,employee,2023-02-06,
+E006,Kofi Mensah,kofi.mensah@sedgewren.example,Engineering,Engineer,employee,2023-09-18,
+E007,Lucia Ferrante,lucia.ferrante@sedgewren.example,Engineering,Engineer,employee,2024-04-01,
+E008,Arjun Bhatt,arjun.bhatt@sedgewren.example,Engineering,Machine Learning Engineer,employee,2023-05-22,
+E009,Sofia Castellanos,sofia.castellanos@sedgewren.example,Engineering,Machine Learning Engineer,employee,2025-01-13,
+E010,Ben Whitlock,ben.whitlock@sedgewren.example,Engineering,Site Reliability Engineer,employee,2023-11-06,
+E011,Naomi Feldman,naomi.feldman@sedgewren.example,Security,Security Engineer,employee,2025-03-03,
+E012,Grace Adeyemi,grace.adeyemi@sedgewren.example,Support,Head of Support,employee,2023-01-09,
+E013,Ivan Petrov,ivan.petrov@sedgewren.example,Support,Support Specialist,employee,2024-02-12,
+E014,Leila Haddad,leila.haddad@sedgewren.example,Support,Support Specialist,employee,2024-08-19,
+E015,Marcus Thorne,marcus.thorne@sedgewren.example,Support,Support Specialist,employee,2025-06-02,
+E016,Yuki Tanabe,yuki.tanabe@sedgewren.example,Product,Product Manager,employee,2023-07-10,
+E017,Olivia Brandt,olivia.brandt@sedgewren.example,Product,Product Designer,employee,2024-05-06,
+E018,Samir Qureshi,samir.qureshi@sedgewren.example,Sales,Account Executive,employee,2024-09-03,
+E019,Chloe Marchetti,chloe.marchetti@sedgewren.example,Sales,Account Executive,employee,2025-08-11,
+E020,Dev Raman,dev.raman@sedgewren.example,Customer Success,Customer Success Manager,employee,2024-03-18,
+E021,Elena Vasquez,elena.vasquez@sedgewren.example,Marketing,Marketing Lead,employee,2024-10-07,
+E022,Peter Okonkwo,peter.okonkwo@sedgewren.example,People,People Operations Lead,employee,2023-04-03,
+E023,Ruth Abramson,ruth.abramson@sedgewren.example,Finance,Controller,employee,2023-08-21,
+E024,Jonas Keller,jonas.keller@sedgewren.example,Engineering,Engineer,employee,2023-10-02,2026-08-14
+E025,Amara Diallo,amara.diallo@sedgewren.example,Support,Support Specialist,employee,2024-06-10,2026-09-04
+E026,Farah Siddiqui,farah.siddiqui@sedgewren.example,Engineering,Engineer,employee,2026-09-21,
+C001,Nikhil Varma,nikhil.varma@sedgewren.example,Engineering,Quality Assurance Contractor,contractor,2026-02-02,2026-07-31
+C002,Tessa Nguyen,tessa.nguyen@sedgewren.example,Support,Conversation Quality Contractor,contractor,2026-06-01,2026-12-31

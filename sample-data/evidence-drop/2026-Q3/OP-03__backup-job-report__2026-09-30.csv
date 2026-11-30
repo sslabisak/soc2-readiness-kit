@@ -1,0 +1,7 @@
+field,value
+sample_placeholder,true
+note,Sample placeholder. Sedgewren is a fictional company and this file holds no real data.
+control_id,OP-03
+control,"Production data is backed up daily, and a restore is tested each quarter."
+a_real_file_would_be,"backup job report, dated 2026-09-30"
+evidence_expected,Backup job report; restore test record

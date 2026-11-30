@@ -1,0 +1,7 @@
+field,value
+sample_placeholder,true
+note,Sample placeholder. Sedgewren is a fictional company and this file holds no real data.
+control_id,AI-02
+control,"Customer conversations are not used to train or fine-tune shared models without the customer's written opt-in, and the training pipeline reads only from a list of opted-in customers."
+a_real_file_would_be,"training opt in list, dated 2026-09-22"
+evidence_expected,Opt-in list; pipeline configuration; opt-in records

@@ -1,0 +1,7 @@
+field,value
+sample_placeholder,true
+note,Sample placeholder. Sedgewren is a fictional company and this file holds no real data.
+control_id,AI-05
+control,"Actions the AI agent can take in a customer's systems are limited by per-customer permissions and dollar limits, high-risk actions need human approval, and every action is logged."
+a_real_file_would_be,"agent action log sample, dated 2026-09-30"
+evidence_expected,Permission configuration; sample of the action log

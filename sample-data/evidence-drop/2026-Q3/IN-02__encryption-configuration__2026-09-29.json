@@ -1,0 +1,8 @@
+{
+  "sample_placeholder": true,
+  "note": "Sample placeholder. Sedgewren is a fictional company and this file holds no real data.",
+  "control_id": "IN-02",
+  "control": "Customer data is encrypted in transit and at rest.",
+  "a_real_file_would_be": "encryption configuration, dated 2026-09-29",
+  "evidence_expected": "Configuration export; transport security scan"
+}

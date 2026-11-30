@@ -1,0 +1,7 @@
+field,value
+sample_placeholder,true
+note,Sample placeholder. Sedgewren is a fictional company and this file holds no real data.
+control_id,AC-04
+control,Privileged roles are limited to the departments approved in the role matrix.
+a_real_file_would_be,"role matrix, dated 2026-10-05"
+evidence_expected,Role matrix; access review record

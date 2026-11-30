@@ -1,0 +1,33 @@
+{
+  "dormant_days": 90,
+  "roster": "hr_roster.csv",
+  "role_matrix": "role_matrix.csv",
+  "systems": [
+    {
+      "name": "Identity provider",
+      "file": "idp_users.csv",
+      "columns": {"account": "username", "email": "email", "status": "status", "role": "role", "mfa": "mfa_enrolled", "last_activity": "last_login"},
+      "active_values": ["active"],
+      "privileged_roles": ["admin"]
+    },
+    {
+      "name": "Source control",
+      "file": "source_control_members.csv",
+      "columns": {"account": "login", "email": "email", "role": "role", "mfa": "two_factor", "last_activity": "last_active", "type": "account_type", "owner": "owner_email"},
+      "privileged_roles": ["owner"]
+    },
+    {
+      "name": "Cloud platform",
+      "file": "cloud_iam_users.csv",
+      "columns": {"account": "user_name", "email": "email", "role": "policy", "mfa": "mfa", "last_activity": "last_activity", "type": "account_type", "owner": "owner_email"},
+      "privileged_roles": ["Admin", "PowerUser"]
+    },
+    {
+      "name": "Support console",
+      "file": "support_console_users.csv",
+      "columns": {"account": "email", "email": "email", "role": "role", "last_activity": "last_login"},
+      "privileged_roles": ["admin"],
+      "note": "Sign-in is through the identity provider, so multi-factor authentication is checked there."
+    }
+  ]
+}

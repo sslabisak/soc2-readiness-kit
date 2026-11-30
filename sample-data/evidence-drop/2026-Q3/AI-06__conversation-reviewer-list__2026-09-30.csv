@@ -1,0 +1,7 @@
+field,value
+sample_placeholder,true
+note,Sample placeholder. Sedgewren is a fictional company and this file holds no real data.
+control_id,AI-06
+control,Staff review of customer conversations for quality is limited to trained reviewers and excludes customers flagged for protected health information unless the business associate agreement permits it.
+a_real_file_would_be,"conversation reviewer list, dated 2026-09-30"
+evidence_expected,Reviewer list; sampling log

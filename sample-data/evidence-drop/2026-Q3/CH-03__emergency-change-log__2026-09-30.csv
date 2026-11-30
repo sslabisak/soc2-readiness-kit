@@ -1,0 +1,7 @@
+field,value
+sample_placeholder,true
+note,Sample placeholder. Sedgewren is a fictional company and this file holds no real data.
+control_id,CH-03
+control,"Infrastructure is defined in code, and emergency changes are reviewed within two business days."
+a_real_file_would_be,"emergency change log, dated 2026-09-30"
+evidence_expected,Infrastructure repository history; emergency change log

@@ -1,0 +1,8 @@
+{
+  "sample_placeholder": true,
+  "note": "Sample placeholder. Sedgewren is a fictional company and this file holds no real data.",
+  "control_id": "AI-04",
+  "control": "A model, prompt, or tool change ships only after the evaluation suite passes, including tests for data leaking between customers and for unsafe actions.",
+  "a_real_file_would_be": "evaluation results release 2026 09, dated 2026-09-28",
+  "evidence_expected": "Evaluation results attached to the release"
+}

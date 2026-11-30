@@ -1,0 +1,13 @@
+login,email,role,two_factor,last_active,account_type,owner_email
+dreyes,daniel.reyes@sedgewren.example,owner,true,2026-10-16,human,
+twieczorek,tomasz.wieczorek@sedgewren.example,owner,true,2026-10-19,human,
+pnatarajan,priya.natarajan@sedgewren.example,owner,true,2026-10-16,human,
+hlindqvist,hannah.lindqvist@sedgewren.example,member,true,2026-10-16,human,
+kmensah,kofi.mensah@sedgewren.example,member,true,2026-10-19,human,
+lferrante,lucia.ferrante@sedgewren.example,member,true,2026-10-16,human,
+abhatt,arjun.bhatt@sedgewren.example,member,true,2026-10-19,human,
+scastellanos,sofia.castellanos@sedgewren.example,member,true,2026-10-16,human,
+bwhitlock,ben.whitlock@sedgewren.example,member,true,2026-10-19,human,
+nfeldman,naomi.feldman@sedgewren.example,member,true,2026-10-19,human,
+fsiddiqui,farah.siddiqui@sedgewren.example,member,true,2026-10-19,human,
+build-bot,build-bot@sedgewren.example,member,,2026-10-19,service,ben.whitlock@sedgewren.example

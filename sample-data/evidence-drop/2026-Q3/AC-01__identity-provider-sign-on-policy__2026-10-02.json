@@ -1,0 +1,8 @@
+{
+  "sample_placeholder": true,
+  "note": "Sample placeholder. Sedgewren is a fictional company and this file holds no real data.",
+  "control_id": "AC-01",
+  "control": "Single sign-on with multi-factor authentication is required for every in-scope system.",
+  "a_real_file_would_be": "identity provider sign on policy, dated 2026-10-02",
+  "evidence_expected": "Identity provider policy export; access review record"
+}

@@ -1,0 +1,7 @@
+field,value
+sample_placeholder,true
+note,Sample placeholder. Sedgewren is a fictional company and this file holds no real data.
+control_id,HR-01
+control,Background checks are completed before a new hire's start date.
+a_real_file_would_be,"background check log, dated 2026-09-30"
+evidence_expected,"Completion log, without the report contents"

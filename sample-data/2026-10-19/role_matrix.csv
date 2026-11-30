@@ -1,0 +1,6 @@
+system,role,allowed_departments
+Identity provider,admin,Security;Engineering;People
+Source control,owner,Engineering;Security
+Cloud platform,Admin,Engineering;Security
+Cloud platform,PowerUser,Engineering;Security
+Support console,admin,Support;Security

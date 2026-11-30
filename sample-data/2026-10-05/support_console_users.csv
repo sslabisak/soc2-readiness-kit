@@ -1,0 +1,11 @@
+email,role,can_view_conversations,last_login
+grace.adeyemi@sedgewren.example,admin,yes,2026-10-05
+priya.natarajan@sedgewren.example,admin,yes,2026-09-22
+samir.qureshi@sedgewren.example,admin,yes,2026-09-17
+ivan.petrov@sedgewren.example,agent,yes,2026-10-05
+leila.haddad@sedgewren.example,agent,yes,2026-10-02
+marcus.thorne@sedgewren.example,agent,yes,2026-10-05
+tessa.nguyen@sedgewren.example,agent,yes,2026-10-02
+nikhil.varma@sedgewren.example,agent,yes,2026-07-30
+dev.raman@sedgewren.example,viewer,no,2026-10-01
+yuki.tanabe@sedgewren.example,viewer,no,2026-09-24
